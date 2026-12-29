@@ -1,17 +1,19 @@
 # Shano A — Portfolio
 
-Personal portfolio highlighting **Master Data Management (MDM)**, **Informatica IDMC**, **Cloud Data Integration (CDI)**, **Cloud Data Quality (CDQ)**, **Databricks**, **SQL Data Engineering**, **Python**, and **Machine Learning**.
+Personal portfolio for **Shano A** (MDM Developer at InfaWorx), designed with a luminous white & rose-coral-peach aura aesthetic, high-contrast editorial serif typography, frosted-glass section cards, and a roaming cartoon companion modeled after Shano.
 
-## Highlights
+## Features
 
-- **Interactive MDM & CDQ Engine:** Toggle data quality standardization, validation, and null-resolution rules, adjust match confidence thresholds (`60%–98%`), and switch survivorship policies (`Source Trust Priority` vs `Most Recent Timestamp`) to inspect live Golden Record consolidation and field lineage.
-- **IDMC CDI → Databricks Medallion Viewer:** Interactive 4-stage pipeline architecture (`Bronze` → `Silver CDQ` → `Silver MDM` → `Gold Delta`) with SQL and PySpark transformation examples.
-- **Python & ML Evaluation Lab:** Live classification decision-threshold explorer updating Precision, Recall, F1-Score, Accuracy, and a 2×2 Confusion Matrix alongside Scikit-learn pipeline code.
-- **Career, Projects & Credentials:** Experience timeline (InfaWorx, Internship Studio, Numota Technology), public GitHub projects, verified ISO 9001:2015 Data Science Internship Certificate (`ISDSCI3199752`), and downloadable CV PDF.
+- **Multi-Page Section Navigation:** Discrete views for `Overview`, `Experience`, `Projects`, `Skills`, `Credentials`, and `Contact` — synced to URL hashes with smooth editorial transitions and browser Back/Forward support.
+- **Luminous Aura Visual Theme:** Pure white canvas with soft blurred rose-pink, coral, and champagne-peach radial gradients that subtly shift per section, paired with an editorial serif `portfolio` wordmark, rotating circular specialty ring, iridescent 3D glass cursor emblem, and thin outline micro-pills.
+- **Roaming Cartoon Shano Companion:** Transparent cutout mascot (`./assets/shano-cartoon.png`) that moves gently around the interface with directional facing, stride/idle animations, contextual speech bubbles per page, click-to-hop interaction, and a `Pause Buddy` / `Play Buddy` motion toggle.
+- **Curated Public Projects:** Showcases **CureConnect** and **ML Playground**.
+- **Popup-Only Certificate & CV Download:** Verified iStudio Data Science Internship Certificate (`ISDSCI3199752`) opens cleanly in a modal popup when clicking **View Certificate** (never cluttering the page inline), alongside a direct **Download CV (PDF)** link.
+- **Direct Contact (No Phone Listed):** Email (`shanoofficial01@gmail.com` with one-click copy), GitHub, and location.
 
 ## Local Preview
 
-Requires Node.js 22+ (no external packages needed):
+Requires Node.js 22+ (zero external dependencies):
 
 ```bash
 npm start

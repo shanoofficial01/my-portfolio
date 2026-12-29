@@ -39,11 +39,8 @@ function setSecurityHeaders(res) {
 }
 
 function getCacheControl(ext) {
-  if (ext === '.html') {
-    return 'public, max-age=300';
-  }
-  if (ext === '.css' || ext === '.js' || ext === '.mjs') {
-    return 'public, max-age=3600';
+  if (ext === '.html' || ext === '.css' || ext === '.js' || ext === '.mjs') {
+    return 'no-cache';
   }
   return 'public, max-age=86400';
 }
