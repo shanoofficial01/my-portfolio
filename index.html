@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shano A — Portfolio | MDM, CDQ, Data &amp; ML</title>
+  <title>My Portfolio — Shano A | MDM, CDQ, Data &amp; ML</title>
   <meta
     name="description"
     content="Portfolio of Shano A — MDM Developer specializing in Master Data Management, Informatica IDMC, Cloud Data Integration (CDI), Cloud Data Quality (CDQ), Databricks, SQL, Python, and Machine Learning."
   />
-  <meta property="og:title" content="Shano A — Portfolio | MDM, CDQ, Data &amp; ML" />
+  <meta property="og:title" content="My Portfolio — Shano A | MDM, CDQ, Data &amp; ML" />
   <meta
     property="og:description"
     content="Master Data Management, Cloud Data Quality, Informatica IDMC, Databricks, Python &amp; Machine Learning — presented in a multi-page interactive portfolio."
   />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="theme-color" content="#07080B" />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF3B8A'/%3E%3Cstop offset='55%25' stop-color='%23FF7E67'/%3E%3Cstop offset='100%25' stop-color='%23FFD19A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-size='28' font-weight='700' fill='%23111111'%3ESA%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF'/%3E%3Cstop offset='50%25' stop-color='%23CBD5E1'/%3E%3Cstop offset='100%25' stop-color='%2364748B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230B0D11' stroke='%2394A3B8' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-size='28' font-weight='700' fill='url(%23g)'%3ESA%3C/text%3E%3C/svg%3E"
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,25 +26,26 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body data-page="overview">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Luminous Blurred Aura Background Layer -->
+  <!-- Obsidian Black & Liquid Silver Ambient Aura + Interactive Glow -->
   <div class="aura-bg" id="aura-bg" aria-hidden="true">
-    <div class="aura-blob aura-pink"></div>
-    <div class="aura-blob aura-coral"></div>
-    <div class="aura-blob aura-peach"></div>
-    <div class="aura-blob aura-blush"></div>
+    <div class="aura-blob aura-silver"></div>
+    <div class="aura-blob aura-titanium"></div>
+    <div class="aura-blob aura-platinum"></div>
+    <div class="aura-blob aura-steel"></div>
+    <div class="silver-spotlight" id="silver-spotlight"></div>
   </div>
 
-  <!-- Minimal Floating Glass Header -->
+  <!-- Minimal Floating Smoked-Glass Header -->
   <header class="site-header" id="site-header">
     <div class="header-shell">
-      <a href="#overview" class="brand" data-nav-page="overview" aria-label="Shano A — Overview">
+      <a href="#overview" class="brand" data-nav-page="overview" aria-label="My Portfolio — Overview">
         <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-name">Shano A</span>
+        <span class="brand-name">My Portfolio</span>
       </a>
 
       <nav class="primary-nav" aria-label="Portfolio sections">
@@ -57,17 +58,6 @@
       </nav>
 
       <div class="header-actions">
-        <button
-          type="button"
-          class="buddy-toggle-btn"
-          id="buddy-toggle-btn"
-          aria-pressed="false"
-          title="Pause or resume cartoon Shano roaming"
-        >
-          <span class="buddy-toggle-dot" aria-hidden="true"></span>
-          <span id="buddy-toggle-label">Pause Buddy</span>
-        </button>
-
         <a href="./assets/Shano-A-CV.pdf" class="btn-cv-pill" download="Shano-A-CV.pdf">
           <span>Download CV</span>
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -100,7 +90,7 @@
         <a href="#credentials" class="mobile-link" data-nav-page="credentials">Credentials</a>
         <a href="#contact" class="mobile-link" data-nav-page="contact">Contact</a>
         <div class="mobile-nav-actions">
-          <a href="./assets/Shano-A-CV.pdf" class="btn btn-dark btn-sm" download="Shano-A-CV.pdf">Download CV (PDF)</a>
+          <a href="./assets/Shano-A-CV.pdf" class="btn btn-silver btn-sm" download="Shano-A-CV.pdf">Download CV (PDF)</a>
         </div>
       </nav>
     </div>
@@ -112,13 +102,13 @@
     <!-- PAGE 1: OVERVIEW -->
     <section class="page-view page-overview is-active" id="page-overview" data-page="overview" aria-labelledby="hero-title">
       <div class="container overview-layout">
-        <p class="eyebrow">SHANO A &nbsp;&middot;&nbsp; MDM DEVELOPER &nbsp;&middot;&nbsp; INDIA</p>
+        <p class="eyebrow">MDM DEVELOPER &nbsp;&middot;&nbsp; INFAWORX &nbsp;&middot;&nbsp; INDIA</p>
 
-        <!-- Signature Reference-Image Editorial Wordmark + Circular Ring + 3D Glass Arrow -->
+        <!-- Monumental Editorial Serif Wordmark + Rotating Silver Ring + 3D Chrome Glass Arrow -->
         <div class="hero-wordmark-stage">
-          <h1 id="hero-title" class="editorial-wordmark" aria-label="Shano A Portfolio">
-            <span class="wordmark-blur-echo" aria-hidden="true">port<em>fo</em>li<em>o</em></span>
-            <span class="wordmark-main">port<em>fo</em>li<em>o</em></span>
+          <h1 id="hero-title" class="editorial-wordmark" aria-label="Shano A">
+            <span class="wordmark-blur-echo" aria-hidden="true">Sha<em>no</em> <em>A</em></span>
+            <span class="wordmark-main">Sha<em>no</em> <em>A</em></span>
           </h1>
 
           <div class="orbit-emblem" aria-hidden="true">
@@ -135,25 +125,25 @@
 
             <svg class="glass-cursor-svg" viewBox="0 0 90 90" width="82" height="82">
               <defs>
-                <linearGradient id="glassFacetTop" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92" />
-                  <stop offset="42%" stop-color="#FFD2A6" stop-opacity="0.82" />
-                  <stop offset="100%" stop-color="#FF5594" stop-opacity="0.72" />
+                <linearGradient id="chromeFacetTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98" />
+                  <stop offset="46%" stop-color="#DCE4EE" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#8EA5BC" stop-opacity="0.78" />
                 </linearGradient>
-                <linearGradient id="glassFacetBottom" x1="0%" y1="100%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#C9B7FF" stop-opacity="0.58" />
-                  <stop offset="50%" stop-color="#FF9E7D" stop-opacity="0.78" />
-                  <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.88" />
+                <linearGradient id="chromeFacetBottom" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3A4656" stop-opacity="0.88" />
+                  <stop offset="52%" stop-color="#9FB0C4" stop-opacity="0.82" />
+                  <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.95" />
                 </linearGradient>
-                <filter id="cursorSoftShadow" x="-30%" y="-30%" width="160%" height="160%">
-                  <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#E24E79" flood-opacity="0.34" />
+                <filter id="chromeSoftGlow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#E2E8F0" flood-opacity="0.46" />
                 </filter>
               </defs>
-              <g filter="url(#cursorSoftShadow)" transform="rotate(-14 45 45)">
-                <path d="M16 18 L76 44 L44 50 L36 74 Z" fill="url(#glassFacetTop)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
-                <path d="M76 44 L44 50 L36 74 Z" fill="url(#glassFacetBottom)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" stroke-linejoin="round" />
-                <path d="M16 18 L44 50" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
-                <path d="M16 18 L76 44" stroke="#6B2B3A" stroke-opacity="0.22" stroke-width="1" />
+              <g filter="url(#chromeSoftGlow)" transform="rotate(-14 45 45)">
+                <path d="M16 18 L76 44 L44 50 L36 74 Z" fill="url(#chromeFacetTop)" stroke="#FFFFFF" stroke-width="1.9" stroke-linejoin="round" />
+                <path d="M76 44 L44 50 L36 74 Z" fill="url(#chromeFacetBottom)" stroke="#E2E8F0" stroke-opacity="0.78" stroke-width="1.2" stroke-linejoin="round" />
+                <path d="M16 18 L44 50" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity="0.95" />
+                <path d="M16 18 L76 44" stroke="#0F172A" stroke-opacity="0.32" stroke-width="1" />
               </g>
             </svg>
           </div>
@@ -188,13 +178,13 @@
         </div>
 
         <p class="hero-intro">
-          Hi, I&rsquo;m <strong>Shano A</strong> &mdash; an MDM Developer at <strong>InfaWorx</strong>
-          crafting trusted <em>Golden Records</em> across Informatica IDMC, Cloud Data Integration (CDI),
-          Cloud Data Quality (CDQ), and Databricks, paired with Python &amp; applied machine learning.
+          MDM Developer at <strong>InfaWorx</strong> crafting trusted <em>Golden Records</em> across
+          Informatica IDMC, Cloud Data Integration (CDI), Cloud Data Quality (CDQ), and Databricks,
+          paired with Python &amp; applied machine learning.
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-dark" data-nav-page="projects">
+          <a href="#projects" class="btn btn-silver" data-nav-page="projects">
             <span>View Projects</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12" />
@@ -405,7 +395,7 @@
                 href="https://github.com/shanoofficial01/cureconnect"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-dark btn-sm"
+                class="btn btn-silver btn-sm"
               >
                 <span>Explore CureConnect</span>
                 <span aria-hidden="true">&nearr;</span>
@@ -447,7 +437,7 @@
                 href="https://github.com/shanoofficial01/ml-playground"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-dark btn-sm"
+                class="btn btn-silver btn-sm"
               >
                 <span>Explore ML Playground</span>
                 <span aria-hidden="true">&nearr;</span>
@@ -575,7 +565,7 @@
                 Mentor: Tanusha Majumdar
               </p>
             </div>
-            <button type="button" class="btn btn-dark btn-sm open-cert-btn" data-cert="istudio">
+            <button type="button" class="btn btn-silver btn-sm open-cert-btn" data-cert="istudio">
               <span>View Certificate</span>
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M15 3h6v6" />
@@ -633,7 +623,7 @@
       </div>
     </section>
 
-    <!-- PAGE 6: CONTACT (NO Phone Number anywhere) -->
+    <!-- PAGE 6: CONTACT (Gmail Web Compose, NO Phone Number) -->
     <section class="page-view" id="page-contact" data-page="contact" aria-labelledby="contact-title" hidden>
       <div class="container page-inner">
         <header class="page-head">
@@ -649,11 +639,20 @@
           <div class="contact-left">
             <h3 class="contact-subhead">Reach out directly</h3>
             <p class="contact-copy">
-              The quickest way to reach me is via email or GitHub. You can also grab a copy of my
-              latest CV PDF right here.
+              Click <strong>Send Email</strong> to open Gmail directly with my email address
+              already filled in, or copy the address with one click.
             </p>
             <div class="contact-actions">
-              <a href="mailto:shanoofficial01@gmail.com" class="btn btn-dark">Send Email</a>
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shanoofficial01%40gmail.com&amp;su=Hello%20Shano%20%E2%80%94%20Portfolio%20Inquiry"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-silver"
+                id="send-email-btn"
+              >
+                <span>Send Email</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
               <button type="button" class="btn btn-glass" id="copy-email-btn">
                 <span id="copy-email-label">Copy Email Address</span>
               </button>
@@ -664,8 +663,16 @@
 
           <dl class="contact-info">
             <div class="contact-row">
-              <dt>Email</dt>
-              <dd><a href="mailto:shanoofficial01@gmail.com">shanoofficial01@gmail.com</a></dd>
+              <dt>Email (Opens Gmail)</dt>
+              <dd>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shanoofficial01%40gmail.com&amp;su=Hello%20Shano%20%E2%80%94%20Portfolio%20Inquiry"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  shanoofficial01@gmail.com &nearr;
+                </a>
+              </dd>
             </div>
             <div class="contact-row">
               <dt>GitHub</dt>
@@ -690,36 +697,19 @@
     </section>
   </main>
 
-  <!-- Roaming Cartoon Shano Companion (Non-blocking overlay) -->
-  <div class="cartoon-stage" id="cartoon-stage" aria-live="off">
-    <button
-      type="button"
-      class="cartoon-buddy is-idle"
-      id="cartoon-buddy"
-      aria-label="Cartoon Shano companion — click for a quick greeting"
-    >
-      <span class="buddy-bubble" id="buddy-bubble" aria-hidden="true">Hi! I&rsquo;m Shano</span>
-      <span class="buddy-sprite" id="buddy-sprite">
-        <img
-          src="./assets/shano-cartoon.png"
-          alt="Cartoon character of Shano A"
-          class="buddy-img"
-          width="174"
-          height="340"
-          draggable="false"
-        />
-      </span>
-      <span class="buddy-shadow" aria-hidden="true"></span>
-    </button>
-  </div>
-
-  <!-- Minimal Fixed/Subtle Footer -->
+  <!-- Minimal Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; <span id="current-year">2026</span> Shano A &middot; MDM, CDQ, Data &amp; ML</p>
       <div class="footer-links">
         <a href="https://github.com/shanoofficial01" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:shanoofficial01@gmail.com">Email</a>
+        <a
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shanoofficial01%40gmail.com&amp;su=Hello%20Shano%20%E2%80%94%20Portfolio%20Inquiry"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Email
+        </a>
         <a href="./assets/Shano-A-CV.pdf" download="Shano-A-CV.pdf">CV (PDF)</a>
       </div>
     </div>
@@ -764,6 +754,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=2"></script>
+  <script type="module" src="./app.js?v=3"></script>
 </body>
 </html>
