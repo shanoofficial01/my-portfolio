@@ -1070,8 +1070,60 @@ body[data-page='contact'] .aura-platinum { transform: translate(-32vw, -10vh) sc
   flex: 1 0 auto;
 }
 
+.project-card-featured {
+  grid-column: 1 / -1;
+}
+
+.project-top-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.goldiee-modules {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 6px 0 10px;
+  padding: 16px 0 14px;
+  border-top: 1px solid rgba(226, 232, 240, 0.12);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.12);
+}
+
+.goldiee-module {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-right: 12px;
+  border-right: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.goldiee-module:last-child {
+  padding-right: 0;
+  border-right: none;
+}
+
+.module-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--silver-bright);
+}
+
+.goldiee-module p {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
 .project-card-foot {
   margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 /* =========================================================
@@ -1480,6 +1532,20 @@ body[data-page='contact'] .aura-platinum { transform: translate(-32vw, -10vh) sc
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .goldiee-modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .goldiee-module:nth-child(2n) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .goldiee-module:nth-child(-n + 2) {
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.1);
+  }
+
   .edu-note {
     padding-left: 0;
     padding-top: 14px;
@@ -1587,5 +1653,28 @@ body[data-page='contact'] .aura-platinum { transform: translate(-32vw, -10vh) sc
 
   .cert-item .open-cert-btn {
     grid-column: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .goldiee-modules {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .goldiee-module {
+    border-right: none !important;
+    padding-right: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.1);
+  }
+
+  .goldiee-module:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .project-card-top {
+    flex-wrap: wrap;
+    row-gap: 6px;
   }
 }

@@ -26,7 +26,7 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body data-page="overview">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -347,22 +347,104 @@
       </div>
     </section>
 
-    <!-- PAGE 3: PROJECTS (Strictly CureConnect & ML Playground only) -->
+    <!-- PAGE 3: PROJECTS (Goldiee, CureConnect & ML Playground) -->
     <section class="page-view" id="page-projects" data-page="projects" aria-labelledby="projects-title" hidden>
       <div class="container page-inner">
         <header class="page-head">
           <p class="eyebrow">03 &nbsp;/&nbsp; SELECTED WORK</p>
           <h2 id="projects-title" class="page-title">Pro<em>jects</em></h2>
           <p class="page-lead">
-            Two featured public builds exploring applied machine learning, healthcare intelligence,
-            and interactive neural network intuition.
+            Three featured public builds spanning Informatica IDMC-style data engineering
+            (MDM, CDGC, CDI &amp; CDQ), applied healthcare ML, and interactive machine learning labs.
           </p>
         </header>
 
         <div class="projects-showcase">
+          <article class="glass-card project-showcase-card project-card-featured">
+            <div class="project-card-top">
+              <span class="project-num">01 &nbsp;/&nbsp; MDM &middot; CDGC &middot; CDI &middot; CDQ</span>
+              <div class="project-top-links">
+                <a
+                  href="https://shanoofficial01.github.io/Goldiee/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-gh-link"
+                >
+                  <span>Live App</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a
+                  href="https://github.com/shanoofficial01/Goldiee"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-gh-link"
+                >
+                  <span>GitHub</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card-title">Goldiee</h3>
+            <p class="project-subtitle">Informatica IDMC-Style Data Engineering Playground</p>
+            <p class="project-card-desc">
+              Multi-route enterprise data playground uniting four interconnected IDMC-style modules
+              inside a persistent multi-project workspace powered by client-side SQLite
+              (<code>sql.js</code>) and IndexedDB. Includes a CSV-as-Database SQL workbench with
+              type and PK/FK inference, snapshot restore, and live cross-module trust-score feeds.
+            </p>
+            <div class="goldiee-modules" aria-label="Goldiee core modules">
+              <div class="goldiee-module">
+                <span class="module-code">MDM</span>
+                <p>Entity modeling, XREF crosswalks, survivorship, fuzzy match/merge, unmerge recovery &amp; stewardship queues.</p>
+              </div>
+              <div class="goldiee-module">
+                <span class="module-code">CDGC</span>
+                <p>Faceted catalog explorer, business glossary, CDE registry, 5-stage column lineage &amp; quality scorecards.</p>
+              </div>
+              <div class="goldiee-module">
+                <span class="module-code">CDI</span>
+                <p>Draggable visual mapping designer, expression engine with <code>$$</code> parameters, previews &amp; taskflows.</p>
+              </div>
+              <div class="goldiee-module">
+                <span class="module-code">CDQ</span>
+                <p>Null/regex/range/SQL rules, profiling &amp; anomaly detection, quarantine triage &amp; CSV error reports.</p>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li>MDM</li>
+              <li>CDGC</li>
+              <li>CDI</li>
+              <li>CDQ</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>SQLite (sql.js)</li>
+              <li>IndexedDB</li>
+            </ul>
+            <div class="project-card-foot">
+              <a
+                href="https://shanoofficial01.github.io/Goldiee/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-silver btn-sm"
+              >
+                <span>Launch Live App</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a
+                href="https://github.com/shanoofficial01/Goldiee"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass btn-sm"
+              >
+                <span>View on GitHub</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
           <article class="glass-card project-showcase-card">
             <div class="project-card-top">
-              <span class="project-num">01 &nbsp;/&nbsp; PYTHON &middot; FASTAPI &middot; ML</span>
+              <span class="project-num">02 &nbsp;/&nbsp; PYTHON &middot; FASTAPI &middot; ML</span>
               <a
                 href="https://github.com/shanoofficial01/cureconnect"
                 target="_blank"
@@ -405,16 +487,27 @@
 
           <article class="glass-card project-showcase-card">
             <div class="project-card-top">
-              <span class="project-num">02 &nbsp;/&nbsp; TYPESCRIPT &middot; 14 INTERACTIVE LABS</span>
-              <a
-                href="https://github.com/shanoofficial01/ml-playground"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-gh-link"
-              >
-                <span>GitHub</span>
-                <span aria-hidden="true">&nearr;</span>
-              </a>
+              <span class="project-num">03 &nbsp;/&nbsp; TYPESCRIPT &middot; 14 INTERACTIVE LABS</span>
+              <div class="project-top-links">
+                <a
+                  href="https://shanoofficial01.github.io/ml-playground/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-gh-link"
+                >
+                  <span>Live App</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a
+                  href="https://github.com/shanoofficial01/ml-playground"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-gh-link"
+                >
+                  <span>GitHub</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
             </div>
             <h3 class="project-card-title">ML Playground</h3>
             <p class="project-subtitle">14 Interactive Machine Learning &amp; Deep Learning Labs</p>
@@ -434,12 +527,21 @@
             </ul>
             <div class="project-card-foot">
               <a
-                href="https://github.com/shanoofficial01/ml-playground"
+                href="https://shanoofficial01.github.io/ml-playground/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-silver btn-sm"
               >
-                <span>Explore ML Playground</span>
+                <span>Launch Live App</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a
+                href="https://github.com/shanoofficial01/ml-playground"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass btn-sm"
+              >
+                <span>View on GitHub</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
             </div>
